@@ -5,7 +5,7 @@ export const AuthContext = createContext();
 
 // Create default Axios client configuration
 export const apiClient = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://artisan-alley-thv8.onrender.com/api',
 });
 
 export const AuthProvider = ({ children }) => {
