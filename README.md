@@ -1,4 +1,4 @@
-# 🏺 AuraCraft | Curator Artisan & Handicraft Marketplace
+# Artisan Alley | Curator Artisan & Handicraft Marketplace
 
 AuraCraft is a premium, high-fidelity **MERN Stack** (MongoDB, Express, React, Node.js) web application designed for independent studio artisans to showcase and sell their craft directly to dedicated collectors. The application features elegant parallax visual storytelling, HSL-themed earth palettes, and robust customer-to-artisan interactive messaging tools.
 
